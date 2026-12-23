@@ -1,0 +1,18 @@
+{
+  "name": "discord-gimtadienio-botas",
+  "version": "1.0.0",
+  "description": "Discord gimtadienio botas su ! komanda, slash komandomis, Jubiliatas role ir 24/7 SQLite saugykla",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
